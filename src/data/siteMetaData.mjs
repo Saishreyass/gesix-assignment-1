@@ -2,7 +2,8 @@ export const siteMetadata = {
   title: "S Sai Shreyas Portfolio",
   author: "S Sai Shreyas",
   headerTitle: "S Sai Shreyas",
-  description: "Motivated Computer Science and Engineering student with a solid foundation in programming, problem-solving, and collaborative teamwork.",
+  description:
+    "Motivated Computer Science and Engineering student with a solid foundation in programming, problem-solving, and collaborative teamwork.",
   language: "en-us",
   theme: "light",
   siteName: "ssaishreyas.me",

@@ -1,6 +1,5 @@
 import { type ProjectCardProps } from "@/components/projects/project-card";
 import { type ProjectShowcaseListItem } from "@/components/projects/project-showcase-list";
-import { siteMetadata } from "@/data/siteMetaData.mjs";
 
 export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
   {
@@ -10,7 +9,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
     tags: ["JavaScript", "React.js", "MongoDB", "Cloud Services", "Git"],
     image: {
       LIGHT: "/images/projects/portfolioLight.webp", // Placeholder
-      DARK: "/images/projects/portfolioDark.webp",   // Placeholder
+      DARK: "/images/projects/portfolioDark.webp", // Placeholder
     },
   },
   {
@@ -20,7 +19,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
     tags: ["Python", "OpenCV", "NumPy"],
     image: {
       LIGHT: "/images/projects/jsontreeLight.webp", // Placeholder
-      DARK: "/images/projects/jsontreeDark.webp",   // Placeholder
+      DARK: "/images/projects/jsontreeDark.webp", // Placeholder
     },
   },
   {
@@ -30,7 +29,7 @@ export const PROJECT_SHOWCASE: ProjectShowcaseListItem[] = [
     tags: ["Python", "Tkinter", "SQLite"],
     image: {
       LIGHT: "/images/projects/kanbanLight.webp", // Placeholder
-      DARK: "/images/projects/kanbanDark.webp",   // Placeholder
+      DARK: "/images/projects/kanbanDark.webp", // Placeholder
     },
   },
 ];

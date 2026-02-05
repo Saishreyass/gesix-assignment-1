@@ -51,8 +51,8 @@ export default function LandingHero() {
                 high-performance, user-focused web applications. Skilled in{" "}
                 <span className="font-semibold text-accent">ReactJS</span>,{" "}
                 <span className="font-semibold text-accent">NodeJS</span>,{" "}
-                <span className="font-semibold text-accent">ExpressJS</span>, and
-                an expert in{" "}
+                <span className="font-semibold text-accent">ExpressJS</span>,
+                and an expert in{" "}
                 <span className="font-semibold text-accent">JavaScript</span>,{" "}
                 <span className="font-semibold text-accent">HTML</span>,{" "}
                 <span className="font-semibold text-accent">CSS</span> and{" "}

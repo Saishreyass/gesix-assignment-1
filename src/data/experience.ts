@@ -9,6 +9,7 @@ export const EXPERIENCE: ExperienceShowcaseListItemProps[] = [
     },
     date: "Aug 2025 – Nov 2025",
     location: "Bengaluru",
-    description: "Working as a MERN Stack Developer Intern, contributing to full-stack web application development, API integration, and database management.",
+    description:
+      "Working as a MERN Stack Developer Intern, contributing to full-stack web application development, API integration, and database management.",
   },
 ];
